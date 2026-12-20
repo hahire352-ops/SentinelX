@@ -1,0 +1,6 @@
+{
+  "name": "SENTINEL X",
+  "description": "SENTINEL X v4.0 native Android cybersecurity suite with local firewall, network security, phishing detection, SOC operations, device protection, AES-256-GCM encrypted vault, and verified backup & recovery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

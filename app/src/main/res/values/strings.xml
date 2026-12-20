@@ -1,0 +1,73 @@
+<resources>
+    <string name="app_name">SENTINEL X</string>
+    <string name="brand_wordmark">SENTINEL X</string>
+    <string name="brand_tagline">Hardware-backed encrypted vault</string>
+    <string name="nav_vault">Vault</string>
+    <string name="nav_generator">Generator</string>
+    <string name="nav_audit">Audit</string>
+    <string name="nav_settings">Security</string>
+
+    <!-- Vault -->
+    <string name="vault_search_placeholder">Search secrets, domains, keys…</string>
+    <string name="vault_empty_title">Your vault is sealed &amp; ready</string>
+    <string name="vault_empty_body">Every entry is encrypted on-device with AES-256-GCM using Android Keystore before hitting disk.</string>
+    <string name="vault_add_secret">Add secret</string>
+    <string name="vault_quick_login">Login</string>
+    <string name="vault_quick_api">API Key</string>
+    <string name="vault_quick_note">Secure Note</string>
+    <string name="vault_quick_card">Card</string>
+    <string name="vault_no_matches_title">No matching secrets</string>
+    <string name="vault_no_matches_body">Try clearing filters or searching by service name, username, or tag.</string>
+    <string name="vault_lock_now">Lock vault</string>
+    <string name="vault_clipboard_cleared">Clipboard cleared</string>
+    <string name="vault_copied_secret">Copied — auto-clears in %1$ds</string>
+    <string name="vault_copied_text">Copied to clipboard</string>
+
+    <!-- Entry Editor -->
+    <string name="editor_new_title">New Encrypted Entry</string>
+    <string name="editor_edit_title">Edit Entry</string>
+    <string name="editor_save">Save to Vault</string>
+    <string name="editor_delete">Delete Entry</string>
+    <string name="editor_delete_confirm_title">Shred this secret?</string>
+    <string name="editor_delete_confirm_body">This entry will be permanently erased from the encrypted vault storage.</string>
+    <string name="editor_cancel">Cancel</string>
+    <string name="editor_shred">Shred</string>
+
+    <!-- Lock Screen -->
+    <string name="lock_enter_pin">Enter Master PIN</string>
+    <string name="lock_create_pin">Create Master PIN</string>
+    <string name="lock_confirm_pin">Confirm Master PIN</string>
+    <string name="lock_subtitle_unlock">AES-256-GCM Keystore sealed</string>
+    <string name="lock_subtitle_create">Choose a 6-digit PIN to seal your vault locally.</string>
+    <string name="lock_subtitle_confirm">Re-enter your 6-digit PIN to verify.</string>
+    <string name="lock_pin_mismatch">PINs did not match. Try again.</string>
+    <string name="lock_pin_wrong">Incorrect PIN. %1$d attempts recorded.</string>
+    <string name="lock_skip_setup">Continue without PIN for now</string>
+    <string name="lock_welcome_title">Zero-Knowledge Mobile Vault</string>
+    <string name="lock_welcome_body">Store passwords, API keys, recovery notes, and cards inside an isolated hardware-backed AES-256-GCM container.</string>
+    <string name="lock_initialize_cta">Protect with Master PIN</string>
+
+    <!-- Generator -->
+    <string name="gen_title">Key Generator</string>
+    <string name="gen_subtitle">Cryptographically secure CSPRNG</string>
+    <string name="gen_mode_password">Password</string>
+    <string name="gen_mode_passphrase">Passphrase</string>
+    <string name="gen_copy">Copy</string>
+    <string name="gen_regenerate">Regenerate</string>
+    <string name="gen_use_in_entry">Save as Login</string>
+
+    <!-- Audit -->
+    <string name="audit_title">Security Posture</string>
+    <string name="audit_subtitle">Live cryptographic &amp; vault analysis</string>
+    <string name="audit_all_clear">Zero vulnerabilities detected</string>
+    <string name="audit_all_clear_body">All stored entries meet strong entropy thresholds with unique secrets.</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Security Controls</string>
+    <string name="settings_subtitle">Hardware defense &amp; vault hygiene</string>
+    <string name="settings_wipe_title">Purge Vault Data</string>
+    <string name="settings_wipe_body">Destroy all encrypted entries and reset vault keys permanently.</string>
+    <string name="settings_wipe_confirm_title">Purge entire vault?</string>
+    <string name="settings_wipe_confirm_body">All encrypted items and your Master PIN will be permanently deleted. This cannot be undone.</string>
+    <string name="settings_purge_cta">Purge Vault</string>
+</resources>
